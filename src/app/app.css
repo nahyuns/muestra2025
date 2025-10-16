@@ -1,0 +1,19 @@
+
+.navbar {
+    background-color: rgb(46, 2, 2);
+    a {
+        color: white;
+    }
+}
+
+
+footer {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding-top: 0.5rem !important;
+    padding-bottom: 0.5rem !important;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+}

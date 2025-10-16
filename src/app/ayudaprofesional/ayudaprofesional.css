@@ -1,0 +1,62 @@
+.hero-header {
+    background: linear-gradient(135deg, rgba(46, 2, 2, 0.95) 60%, rgba(0, 0, 0, 0.8) 100%);
+    margin-bottom: 2rem;
+    border-radius: 1rem;
+}
+
+body {
+    background-color: #000;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    background: none;
+    padding: 0;
+    margin: 0 auto;
+    max-width: 800px;
+}
+
+.accordion-item {
+    background: #111;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(106, 17, 203, 0.08);
+    border: none;
+}
+
+.accordion-item:last-child {
+    margin-bottom: 0;
+}
+
+
+footer {
+    margin: 0;
+    padding: 0;
+    background: transparent;
+}
+.accordion-body {
+    background: #111;
+    color: #fff;
+}
+
+.accordion-button {
+    background: #770606;
+    color: #fff;
+    font-weight: bold;
+    border: none;
+}
+
+.accordion-button:not(.collapsed) {
+    background: #770606;
+    color: #fff;
+    box-shadow: none;
+}
+
+code {
+    background: #1a1a1a;
+    color: #ffb3b3;
+    padding: 2px 6px;
+    border-radius: 5px;
+}

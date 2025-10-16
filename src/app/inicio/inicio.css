@@ -1,0 +1,31 @@
+.carousel-inner img {
+  height: 300px;  
+  object-fit: cover; 
+}
+body {
+    background-color: #000;
+}
+.container.mt-4 {
+    margin-bottom: 2rem; 
+}
+
+.card {
+    margin-bottom: 1rem;
+    margin-right: 1rem;
+    background-color:  rgb(46, 2, 2);
+}
+.card-title, .card-text {
+    color: white;
+}
+.card-img-top {
+    height: 150px;
+    object-fit: cover;
+}
+.hero-header {
+    background: linear-gradient(135deg, rgba(46,2,2,0.95) 60%, rgba(0,0,0,0.8) 100%);
+    margin-bottom: 2rem;
+    border-radius: 1rem;
+}
+.hero-header .btn {
+    border-width: 2px;
+}
