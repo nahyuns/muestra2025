@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estadísticas de la Ludopatía</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            border: 0;
+            background: #000;
+        }
+
+        /* 👇 Esto elimina cualquier espacio invisible arriba */
+        body {
+            background-color: #000;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        /* 👇 Elimina padding por defecto en container de bootstrap */
+        .container {
+            padding-top: 0 !important;
+            margin-top: 0 !important;
+        }
+
+        h1 {
+            margin-top: 10px;
+            /* en lugar de 30px */
+        }
+
+        .navbar {
+            background-color: #800000;
+            margin: 0;
+            padding: 0;
+            border: none;
+        }
+
+        .stat-card {
+            background-color: #111111;
+            /* fondo negro suave en tarjetas */
+            border: 2px solid #800000;
+            /* borde bordo */
+            color: white;
+            text-align: center;
+            padding: 20px;
+            border-radius: 10px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .stat-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px #800000;
+        }
+
+        .stat-card h3 {
+            font-size: 2rem;
+            color: #ffffff;
+            margin-bottom: 10px;
+        }
+
+        .stat-card p {
+            color: #cccccc;
+            font-size: 1.1rem;
+        }
+
+        h1 {
+            color: white;
+            text-align: center;
+            margin-top: 30px;
+            margin-bottom: 40px;
+        }
+
+        .info-box {
+            background: #222;
+            border-left: 6px solid #800000;
+            padding: 18px 24px;
+            margin: 40px auto 0 auto;
+            max-width: 700px;
+            border-radius: 8px;
+            font-size: 1.08rem;
+            color: #e0e0e0;
+            box-shadow: 0 0 10px #80000033;
+        }
+
+        footer {
+            background-color: #000000;
+            color: #cccccc;
+            text-align: center;
+            padding: 20px 0 10px 0;
+            margin-top: 50px;
+            border-top: 2px solid #800000;
+            font-size: 0.95rem;
+        }
+
+        .navbar-brand {
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .nav-link {
+            color: #fff !important;
+            margin-right: 10px;
+            transition: color 0.2s;
+        }
+
+        .nav-link:hover {
+            color: #b66 !important;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- TÍTULO -->
+    <div class="container">
+        <h1>Datos Relevantes sobre la Ludopatía en Argentina</h1>
+
+        <!-- TARJETAS -->
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="stat-card">
+                    <h3>70%</h3>
+                    <p>de los apostadores son hombres de entre 18 y 45 años.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="stat-card">
+                    <h3>15%</h3>
+                    <p>de quienes apuestan desarrolla conductas problemáticas.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="stat-card">
+                    <h3>1 de cada 10</h3>
+                    <p>jugadores problemáticos busca ayuda profesional.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="stat-card">
+                    <h3>Más de 3 millones</h3>
+                    <p>de personas han apostado online al menos una vez.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="stat-card">
+                    <h3>En aumento</h3>
+                    <p>la cantidad de jóvenes que acceden a apuestas deportivas.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- INFO DESTACADA -->
+        <div class="info-box mt-5">
+            <strong>¿Sabías que?</strong> La ludopatía es reconocida por la Organización Mundial de la Salud como un
+            trastorno de salud mental. En Argentina, el acceso a juegos de azar online ha incrementado notablemente en
+            los últimos años, afectando especialmente a jóvenes y adolescentes. La prevención y la información son
+            claves para reducir el impacto social y familiar de esta problemática.
+        </div>
+    </div>
+
+    <footer>
+        <div>Fuentes: <a href="https://www.argentina.gob.ar/salud/ludopatia"
+                style="color:rgb(255, 255, 255);">Ministerio de Salud</a> | <a
+                href="https://www.loteriadelaciudad.gob.ar/" style="color:rgb(255, 255, 255);">Lotería de la Ciudad</a>
+        </div>
+        <div>Contacto: <a href="mailto:info@ludopatiaargentina.org"
+                style="color:rgb(255, 255, 255);">info@ludopatiaargentina.org</a></div>
+        <div class="mt-2">&copy; 2025 Ludopatía Argentina</div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>

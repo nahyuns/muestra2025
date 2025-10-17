@@ -1,13 +1,13 @@
 import { Routes } from '@angular/router';
 import { Ayudaprofesional } from './ayudaprofesional/ayudaprofesional';
 import { Inicio } from './inicio/inicio';
-import { Seccioninformativa } from './seccioninformativa/seccioninformativa';
-import { Secciondeestadisticas } from './secciondeestadisticas/secciondeestadisticas';
+import { Estadisticas } from './estadisticas/estadisticas';
+import { Testimonios } from './testimonios/testimonios';
 
 export const routes: Routes = [
     {path: "", component: Inicio},
     {path: "inicio", component: Inicio},
     {path: "ayudaprofesional", component: Ayudaprofesional},
-    {path: "seccioninformativa", component: Seccioninformativa},
-    {path: "secciondeestadisticas", component: Secciondeestadisticas},
+    {path: "estadisticas", component: Estadisticas},
+    {path: "testimonios", component: Testimonios}
 ];
